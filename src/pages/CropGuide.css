@@ -1,0 +1,21 @@
+.action-cards { display: flex; justify-content: space-around; gap: 2rem; flex-wrap: wrap; }
+.modal-overlay { position: fixed; z-index: 1001; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; }
+.modal-content { background-color: #fefefe; padding: 30px; border-radius: 15px; width: 90%; max-width: 600px; text-align: center; position: relative; animation: fadeIn 0.3s; }
+.close-btn { color: #aaa; position: absolute; top: 15px; right: 25px; font-size: 28px; font-weight: bold; cursor: pointer; }
+.modal-content textarea, .modal-content input[type="file"] { width: 95%; padding: 10px; margin-bottom: 1rem; border-radius: 5px; border: 1px solid #ccc; font-family: var(--font-family); }
+#response-area { background-color: #f0f8f7; padding: 1.5rem; border-radius: 10px; text-align: left; margin-top: 1rem; border: 1px solid #d4e9e7; }
+#feedback-area { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #eee; }
+.feedback-btn { background: none; border: 1px solid #ccc; padding: 0.5rem 1rem; border-radius: 20px; cursor: pointer; margin: 0 0.5rem; transition: all 0.3s ease; font-family: var(--font-family); }
+.feedback-btn:hover { background-color: #e0e0e0; }
+.crop-cards-container { display: flex; justify-content: space-around; gap: 1.5rem; flex-wrap: wrap; }
+.crop-card { background: #fff; padding: 2rem 1.5rem; border-radius: 15px; text-align: center; flex: 1; min-width: 220px; border: 1px solid #f0f0f0; cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.crop-card:hover { transform: translateY(-8px); box-shadow: var(--card-shadow); }
+.crop-card-icon { font-size: 3rem; line-height: 1; margin-bottom: 0.5rem; }
+.crop-card h3 { color: var(--primary-color); margin-bottom: 0.5rem; }
+.crop-card p { color: #888; font-size: 0.9rem; margin: 0; }
+.crop-detail-content { display: flex; flex-direction: column; text-align: left; }
+.crop-detail-content img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem; }
+.crop-detail-content ul { list-style-type: none; padding: 0; }
+.crop-detail-content li { margin-bottom: 0.8rem; font-size: 1.1rem; }
+.schemes-list { list-style-type: none; padding-left: 0; }
+.schemes-list li { background-color: #f8f9fa; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid var(--secondary-color); }

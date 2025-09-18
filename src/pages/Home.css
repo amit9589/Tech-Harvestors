@@ -1,0 +1,301 @@
+/* General container */
+.home-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1b5e20;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 50px;
+  background: linear-gradient(120deg, #a5d6a7, #81c784);
+  color: #fff;
+  border-radius: 0 0 50% 50% / 0 0 10% 10%;
+  margin-bottom: 50px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  background-color: #1b5e20;
+  color: #fff;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  background-color: #2e7d32;
+}
+
+/* Services Section */
+.services-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.services-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.services-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service-card {
+  background: #e8f5e9;
+  padding: 30px 20px;
+  width: 250px;
+  border-radius: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Featured Crops */
+.featured-crops {
+  background: #f1f8e9;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.featured-crops h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.crops-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.crop-card {
+  background: #fff;
+  width: 220px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.crop-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.crop-card h3 {
+  margin: 10px 0 5px 0;
+}
+
+.crop-card p {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  padding: 0 10px;
+}
+
+/* Testimonials */
+.testimonials-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.testimonials-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.testimonials-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: #e8f5e9;
+  padding: 25px 20px;
+  width: 250px;
+  border-radius: 20px;
+  font-style: italic;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.testimonial-card span {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* CTA Section */
+.cta-section {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #81c784, #a5d6);
+}
+.home-container {
+  font-family: 'Poppins', sans-serif;
+  color: #1b5e20;
+}
+
+/* Hero */
+.hero-section {
+  background: url('hero-farm.jpg') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(46, 125, 50, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.hero-buttons .cta-button {
+  background-color: #81c784;
+  color: #1b5e20;
+  font-weight: 600;
+  border: none;
+  padding: 12px 25px;
+  margin: 5px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-buttons .cta-button:hover {
+  transform: scale(1.1);
+  background-color: #a5d6a7;
+}
+
+/* Features Section */
+.features-section {
+  padding: 70px 20px;
+  text-align: center;
+  background-color: #e8f5e9;
+}
+
+.features-section h2 {
+  font-size: 2rem;
+  margin-bottom: 50px;
+}
+
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.feature-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  width: 220px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Crop Guide Section */
+.crop-guide-section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.filter-buttons button {
+  margin: 5px;
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background-color: #a5d6a7;
+  color: #1b5e20;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.filter-buttons .active {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+.crops-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.crop-card {
+  background-color: #ffffff;
+  padding: 20px;
+  width: 180px;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0);
+}

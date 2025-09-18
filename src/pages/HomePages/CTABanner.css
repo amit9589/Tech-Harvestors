@@ -1,0 +1,19 @@
+.cta-banner {
+  position: relative;
+  background: url('signup-banner.jpg') no-repeat center/cover;
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+}
+
+.cta-banner h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.cta-banner .cta-button {
+  background-color: #81c784;
+  color: #1b5e20;
+  border: none;
+  padding: 12px;
+}

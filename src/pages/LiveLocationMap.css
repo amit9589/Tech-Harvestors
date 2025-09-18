@@ -1,0 +1,96 @@
+/* LiveLocationMap.css */
+
+.live-location-container {
+  width: 100%; /* Full width */
+  padding: 20px 30px;
+  background: linear-gradient(135deg, #ffff, #ffff); /* New green palette */
+  border-radius: 0; /* Edge-to-edge */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  color: #000000;
+  text-align: center;
+  min-height: 280px; /* Slightly smaller height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.live-location-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(142, 119, 119, 0.25);
+}
+
+.live-location-container h2 {
+  font-size: 1.6rem; /* Slightly smaller font */
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+.live-location-form {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.live-location-form input {
+  padding: 8px 12px;
+  font-size: 0.9rem; /* Smaller font */
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 200px;
+}
+
+.live-location-form button {
+  padding: 8px 14px;
+  font-size: 0.9rem; /* Smaller font */
+  border-radius: 6px;
+  border: none;
+  background: #1b5e20;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.live-location-form button:hover {
+  background: #145a16;
+  transform: scale(1.03);
+}
+
+.weather-info {
+  margin-top: 20px;
+  font-size: 1rem; /* Slightly smaller */
+  line-height: 1.5;
+  font-weight: 500;
+  background: linear-gradient(135deg, #b1ce92d6, #d3cf86c0); /* New green palette */
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 8px rgba(80, 69, 69, 0.15);
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .live-location-container {
+    padding: 15px 20px;
+    min-height: 250px;
+  }
+
+  .live-location-form {
+    flex-direction: column;
+  }
+
+  .live-location-form input {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .weather-info {
+    font-size: 0.95rem;
+  }
+}

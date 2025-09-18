@@ -1,0 +1,49 @@
+.crop-guide-section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.filter-buttons button {
+  margin: 5px;
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background-color: #a5d6a7;
+  color: #1b5e20;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.filter-buttons .active {
+  background-color: #2e7d32;
+  color: #fff;
+}
+
+.crops-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.crop-card {
+  background: #fff;
+  padding: 20px;
+  width: 180px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.crop-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.crop-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
